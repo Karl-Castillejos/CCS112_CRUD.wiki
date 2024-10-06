@@ -4,7 +4,7 @@ Dashboard Interface
 
 Displays a table listing tasks along with their due dates.
 Includes links/buttons for adding new tasks, editing, deleting, and searching for specific tasks.
-Item Management
+Task Management
 
 Users can add new tasks to the dashboard.
 The form requires the input of the task name and its due date.
